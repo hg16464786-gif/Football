@@ -4,6 +4,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: helvetica;
+  scroll-behavior: smooth;
 }
 body {
   overflow-x: hidden;
@@ -276,6 +277,7 @@ button:active:before {
   align-items: center;
   justify-content: space-evenly;
   margin-top: 3%;
+  gap: 30px;
 }
 #section3 {
   img {
@@ -457,7 +459,7 @@ button:active:before {
 }
 #section6 {
   .choose-left {
-    min-height: 100vh;
+    min-height: 70vh;
     width: 50%;
     display: flex;
     flex-direction: column;
@@ -476,7 +478,7 @@ button:active:before {
   }
   .clip-img {
     position: absolute;
-    top: 72px;
+    top: 35px;
     right: 150px;
   }
   .choose-right {
@@ -622,12 +624,21 @@ button:active:before {
     height: 70%;
     width: 100%;
     display: flex;
+    gap: 30px;
 
     padding-left: 3%;
   }
+  .lower-card{
+display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      width: 30%;
+  }
   .lower-card img {
     height: 350px;
-    width: 85%;
+    width: 100%;
     background-size: cover;
     border-radius: 4%;
   }

@@ -1,7 +1,7 @@
 @media (max-width: 768px) {
   section{
     width: 100% !important;
-    padding: 20px;
+    padding: 10px;
   }
   .nav-li-btn {
     display: none;
@@ -138,17 +138,19 @@
       width: 100% !important;
       text-align: center;
       flex-direction: column;
+      
     }
     .choose-clip{
-      width: 100%;
+      width: 70%;
+       clip-path: circle(28% at 51% 46%);
        
     }
 
     .clip-img {
       position: absolute;
-      top: 30px;
-      right: -5px;
-      width: 100%;
+      top: 40px;
+      right: 57px;
+      width: 70%;
     }
 
     .choose-right {
@@ -165,6 +167,7 @@
   #section7 {
     flex-direction: column;
     margin-top: 4%;
+    min-height: 50vh !important;
   }
   #section7 {
     .contact-left {
@@ -175,19 +178,35 @@
       height: 100%;
       width: 100%;
       background-size: cover;
+     margin:0;
+
     }
     .contact-btns {
-      width: 70%;
+      width: 100%;
+    }
+    .input-box{
+      width: 100%;
     }
   }
   #section8 {
+    .blog-upper h2{
+      font-size: 27px;
+    }
+   .blog-upper p{
+      font-size: 18px;
+    }
     .blog-lower {
       flex-direction: column;
-      padding-left: 8%;
+    
+      
     }
     .lower-card {
       margin-top: 4%;
+      width: 100%;
+      
+     
     }
+    
   }
   #footer{
     /* flex-direction: column; */
